@@ -1,0 +1,94 @@
+/* Overall page background and font */
+body {
+    background-color: #FFF5F7;
+    color: #49383D;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Header and welcome message */
+header {
+    background-color: #F8C1CF;
+    color: #963E5E;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 4px solid #E68CA8;
+}
+
+/* Main name heading */
+h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 0;
+}
+
+/* Main content layout */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 25px;
+}
+
+/* Individual content sections */
+section {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #F8C1CF;
+}
+
+/* Section headings */
+h2 {
+    color: #963E5E;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-top: 0;
+    border-bottom: 2px solid #F8C1CF;
+    padding-bottom: 8px;
+}
+
+/* Paragraph spacing */
+p {
+    margin: 10px 0;
+}
+
+/* Interests list */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* Website and email hyperlinks */
+a {
+    color: #963E5E;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #76233F;
+}
+
+/* Personal photograph */
+img {
+    width: 275px;
+    max-width: 95%;
+    height: auto;
+    border: 4px solid #E68CA8;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Footer styling */
+footer {
+    background-color: #F8C1CF;
+    color: #963E5E;
+    text-align: center;
+    padding: 15px;
+    border-top: 4px solid #E68CA8;
+}
